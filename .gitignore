@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.db
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# Tooling
+.pytest_cache/
+.coverage
